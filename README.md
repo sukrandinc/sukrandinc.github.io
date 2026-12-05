@@ -4,7 +4,7 @@ Personal academic website of Sukran Dinc, served by GitHub Pages.
 
 - `index.html`: all page content (bio, research, teaching)
 - `assets/style.css`: design
-- `files/`: CV, paper and slides (the CV link opens `files/resume_sukran.pdf`)
+- `files/`: CV and paper (the CV link opens `files/resume_sukran.pdf`)
 - `images/portrait.jpg`: photo
 
 To update the CV, replace `files/resume_sukran.pdf` with the new PDF under the same name.
